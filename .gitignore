@@ -1,0 +1,72 @@
+# =========================================================
+# 🧠 LangChain RAG System - Gitignore (for uv + VSCode setup)
+# =========================================================
+
+# -----------------------------
+# 🐍 Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info
+.eggs/
+*.log
+*.sqlite3
+build/
+dist/
+wheels/
+.pytest_cache/
+.ipynb_checkpoints/
+*.coverage
+.coverage.*
+
+# -----------------------------
+# 🧩 Project data & artifacts
+# -----------------------------
+data/
+faiss_store/
+notebook/
+cache/
+outputs/
+tmp/
+*.db
+
+# -----------------------------
+# ⚙️ Environments (uv, venv, dotenv)
+# -----------------------------
+.venv/
+.uv/
+.env
+.env.*
+*.env
+
+# -----------------------------
+# 🧰 IDE & Editor settings
+# -----------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -----------------------------
+# 💻 OS-specific files
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# -----------------------------
+# 🔐 Sensitive files / keys
+# -----------------------------
+*.pem
+*.key
+*.json
+*.crt
+*.bak
+
+# -----------------------------
+# 📦 Dependency & package files
+# -----------------------------
+uv.lock
+pip-wheel-metadata/
